@@ -1,0 +1,22 @@
+{
+  "pastille.rythme": "%1/h",
+  "etat.actif": "Au champ depuis %1",
+  "etat.fige": "Plus de nouvelles depuis %1",
+  "etat.arret": "Arrêtée il y a %1",
+  "recoltes.mot": {
+    "one": "récolte",
+    "other": "récoltes"
+  },
+  "rythme": "%1 / h",
+  "semis.mot": "SEMIS",
+  "fige.aide": "Le jeu est figé, ou fermé sans arrêter la ferme.",
+  "arret.inconnu": "Ferme arrêtée.",
+  "tuile.replantees": "Replantées",
+  "tuile.cueillies": "Buissons cueillis",
+  "tuile.shulkers": "Shulkers remplies",
+  "tuile.refus": "Refus du serveur",
+  "activite": "ACTIVITÉ · 30 MIN",
+  "activite.max": "max %1 / 2 min",
+  "butin": "RÉCOLTE",
+  "maj": "mis à jour il y a %1 s"
+}

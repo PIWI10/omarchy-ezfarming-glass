@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "piwi.moisson-glass",
+  "name": "Moisson Glass",
+  "version": "1.0.0",
+  "author": "piwi",
+  "license": "MIT",
+  "description": "Où en est la ferme auto du mod Minecraft Moisson, sans ouvrir le jeu : récoltes, semis, cadence, raison de l'arrêt. Lit l'état que le mod écrit chaque seconde.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Moisson Glass",
+    "description": "Pastille pousse + nombre de récoltes (vert : ferme en cours ; ambre : arrêtée ; gris : jeu figé). Masquée quand la ferme ne tourne pas. Clic : détails.",
+    "category": "Status",
+    "aliases": ["moisson", "farm", "ferme", "minecraft"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

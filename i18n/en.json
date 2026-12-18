@@ -1,0 +1,22 @@
+{
+  "pastille.rythme": "%1/h",
+  "etat.actif": "Farming for %1",
+  "etat.fige": "No news for %1",
+  "etat.arret": "Stopped %1 ago",
+  "recoltes.mot": {
+    "one": "harvest",
+    "other": "harvests"
+  },
+  "rythme": "%1 / h",
+  "semis.mot": "PLANTED",
+  "fige.aide": "The game is frozen, or was closed without stopping the farm.",
+  "arret.inconnu": "Farm stopped.",
+  "tuile.replantees": "Replanted",
+  "tuile.cueillies": "Bushes picked",
+  "tuile.shulkers": "Shulkers filled",
+  "tuile.refus": "Server refusals",
+  "activite": "ACTIVITY · 30 MIN",
+  "activite.max": "max %1 / 2 min",
+  "butin": "HARVEST",
+  "maj": "updated %1 s ago"
+}
