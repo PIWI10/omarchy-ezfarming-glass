@@ -1,4 +1,40 @@
-# Moisson Glass
+<!-- vitrine:debut -->
+<p align="center">
+  <img src="docs/vitrine/logo.png" width="200" alt="Logo de Moisson Glass">
+</p>
+
+<h1 align="center">Moisson Glass : la ferme Minecraft dans la barre Omarchy</h1>
+
+<p align="center"><b>Où en est la ferme auto, sans ouvrir le jeu.</b></p>
+
+<p align="center">
+  Récoltes, semis, cadence et raison de l'arrêt, lus dans l'état que le mod <a href="https://github.com/PIWI10/moisson">Moisson</a> écrit chaque seconde.
+</p>
+
+<p align="center">
+  <img src="docs/vitrine/badge-1.png" height="24" alt="QML : Quickshell">
+  <img src="docs/vitrine/badge-2.png" height="24" alt="Omarchy : widget de barre">
+  <img src="docs/vitrine/badge-3.png" height="24" alt="mod : Moisson 1.1+">
+  <img src="docs/vitrine/badge-4.png" height="24" alt="langues : fr · en">
+</p>
+
+<p align="center">
+  <a href="#fonctionnalités">Fonctionnalités</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#voir-aussi">Voir aussi</a>
+</p>
+
+<p align="center">
+  <a href="#installation"><img src="docs/vitrine/bouton-1.png" height="36" alt="Installation"></a>
+  <a href="https://github.com/PIWI10/moisson"><img src="docs/vitrine/bouton-2.png" height="36" alt="Moisson"></a>
+</p>
+
+<p align="center">
+  <img src="docs/pastille.png" alt="La pastille dans la barre : un épi, les récoltes et la cadence.">
+</p>
+<p align="center"><sub>La pastille dans la barre : un épi, les récoltes et la cadence.</sub></p>
+<!-- vitrine:fin -->
 
 Widget de barre Omarchy pour le mod Minecraft **[Moisson](https://github.com/PIWI10/moisson)** (ferme automatique), dans le style des
 widgets glass (comme Hameçon Glass et Deezer Glass) : on voit où en est la ferme sans ouvrir le jeu,
@@ -62,3 +98,18 @@ Après une modification de `MoissonCard.qml`, le shell garde l'ancienne version 
 
 - [Moisson](https://github.com/PIWI10/moisson) : le mod Minecraft qui écrit l'état lu par ce widget.
 - [Hameçon Glass](https://github.com/PIWI10/piwi.hamecon-glass) : le même widget pour la pêche auto.
+
+<!-- vitrine:famille:debut -->
+---
+
+<p align="center"><sub>
+  <b>Omarchy Glass</b>, dans la même famille :<br>
+  <a href="https://github.com/PIWI10/omarchy-deezer-glass">Deezer Glass</a> ·
+  <a href="https://github.com/PIWI10/omarchy-markets-glass">Marchés Glass</a> ·
+  <a href="https://github.com/PIWI10/omarchy-nordvpn-glass">NordVPN Glass</a> ·
+  <a href="https://github.com/PIWI10/omarchy-containers-glass">Conteneurs Glass</a> ·
+  <a href="https://github.com/PIWI10/omarchy-onepassword-glass">1Password Glass</a> ·
+  <a href="https://github.com/PIWI10/omarchy-agents-tokens">Agents + jetons</a> ·
+  <a href="https://github.com/PIWI10/omarchy-animated-background">Fond animé</a>
+</sub></p>
+<!-- vitrine:famille:fin -->
