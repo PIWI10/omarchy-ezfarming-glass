@@ -97,19 +97,4 @@ Après une modification de `MoissonCard.qml`, le shell garde l'ancienne version 
 ## Voir aussi
 
 - [EZfarming](https://github.com/PIWI10/EZfarming) : le mod Minecraft qui écrit l'état lu par ce widget.
-- [Hameçon Glass](https://github.com/PIWI10/piwi.hamecon-glass) : le même widget pour la pêche auto.
-
-<!-- vitrine:famille:debut -->
----
-
-<p align="center"><sub>
-  <b>Omarchy Glass</b>, dans la même famille :<br>
-  <a href="https://github.com/PIWI10/omarchy-deezer-glass">Deezer Glass</a> ·
-  <a href="https://github.com/PIWI10/omarchy-markets-glass">Marchés Glass</a> ·
-  <a href="https://github.com/PIWI10/omarchy-nordvpn-glass">NordVPN Glass</a> ·
-  <a href="https://github.com/PIWI10/omarchy-containers-glass">Conteneurs Glass</a> ·
-  <a href="https://github.com/PIWI10/omarchy-onepassword-glass">1Password Glass</a> ·
-  <a href="https://github.com/PIWI10/omarchy-agents-tokens">Agents + jetons</a> ·
-  <a href="https://github.com/PIWI10/omarchy-animated-background">Fond animé</a>
-</sub></p>
-<!-- vitrine:famille:fin -->
+- Hameçon Glass : le même widget pour la pêche auto (dépôt privé).
