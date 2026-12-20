@@ -443,7 +443,7 @@ PopupWindow {
           anchors.verticalCenter: parent.verticalCenter
           text: !root.etat ? ""
             : root.fige ? root.tr("fige.aide", "Le jeu est figé, ou fermé sans arrêter la ferme.")
-            : root.etat.message !== "" ? root.etat.message.replace(/^Moisson ?: ?/, "")
+            : root.etat.message !== "" ? root.etat.message.replace(/^(EZfarming|Moisson) ?: ?/, "")
             : root.tr("arret.inconnu", "Ferme arrêtée.")
           textFormat: Text.PlainText
           wrapMode: Text.WordWrap

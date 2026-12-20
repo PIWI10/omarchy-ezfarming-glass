@@ -1,20 +1,20 @@
 <!-- vitrine:debut -->
 <p align="center">
-  <img src="docs/vitrine/logo.png" width="200" alt="Logo de Moisson Glass">
+  <img src="docs/vitrine/logo.png" width="200" alt="Logo de EZfarming Glass">
 </p>
 
-<h1 align="center">Moisson Glass : la ferme Minecraft dans la barre Omarchy</h1>
+<h1 align="center">EZfarming Glass : la ferme Minecraft dans la barre Omarchy</h1>
 
 <p align="center"><b>Où en est la ferme auto, sans ouvrir le jeu.</b></p>
 
 <p align="center">
-  Récoltes, semis, cadence et raison de l'arrêt, lus dans l'état que le mod <a href="https://github.com/PIWI10/moisson">Moisson</a> écrit chaque seconde.
+  Récoltes, semis, cadence et raison de l'arrêt, lus dans l'état que le mod <a href="https://github.com/PIWI10/EZfarming">EZfarming</a> écrit chaque seconde.
 </p>
 
 <p align="center">
   <img src="docs/vitrine/badge-1.png" height="24" alt="QML : Quickshell">
   <img src="docs/vitrine/badge-2.png" height="24" alt="Omarchy : widget de barre">
-  <img src="docs/vitrine/badge-3.png" height="24" alt="mod : Moisson 1.1+">
+  <img src="docs/vitrine/badge-3.png" height="24" alt="mod : EZfarming 1.2+">
   <img src="docs/vitrine/badge-4.png" height="24" alt="langues : fr · en">
 </p>
 
@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="#installation"><img src="docs/vitrine/bouton-1.png" height="36" alt="Installation"></a>
-  <a href="https://github.com/PIWI10/moisson"><img src="docs/vitrine/bouton-2.png" height="36" alt="Moisson"></a>
+  <a href="https://github.com/PIWI10/EZfarming"><img src="docs/vitrine/bouton-2.png" height="36" alt="EZfarming"></a>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 <p align="center"><sub>La pastille dans la barre : un épi, les récoltes et la cadence.</sub></p>
 <!-- vitrine:fin -->
 
-Widget de barre Omarchy pour le mod Minecraft **[Moisson](https://github.com/PIWI10/moisson)** (ferme automatique), dans le style des
+Widget de barre Omarchy pour le mod Minecraft **[EZfarming](https://github.com/PIWI10/EZfarming)** (ferme automatique), dans le style des
 widgets glass (comme Hameçon Glass et Deezer Glass) : on voit où en est la ferme sans ouvrir le jeu,
 pendant qu'il tourne en arrière-plan.
 
@@ -96,7 +96,7 @@ Après une modification de `MoissonCard.qml`, le shell garde l'ancienne version 
 
 ## Voir aussi
 
-- [Moisson](https://github.com/PIWI10/moisson) : le mod Minecraft qui écrit l'état lu par ce widget.
+- [EZfarming](https://github.com/PIWI10/EZfarming) : le mod Minecraft qui écrit l'état lu par ce widget.
 - [Hameçon Glass](https://github.com/PIWI10/piwi.hamecon-glass) : le même widget pour la pêche auto.
 
 <!-- vitrine:famille:debut -->
