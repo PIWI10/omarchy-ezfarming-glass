@@ -65,13 +65,16 @@ pendant qu'il tourne en arrière-plan.
 
 ## Installation
 
-Le dossier est déjà au bon endroit (`~/.config/omarchy/plugins/piwi.moisson-glass`). Pour le mettre
-sur la barre :
+Le dossier du plugin garde son identifiant historique `piwi.moisson-glass` (le mod s'appelait Moisson) :
 
 ```sh
+git clone https://github.com/PIWI10/omarchy-ezfarming-glass ~/.config/omarchy/plugins/piwi.moisson-glass
 omarchy plugin validate ~/.config/omarchy/plugins/piwi.moisson-glass
-omarchy bar put piwi.moisson-glass --after piwi.hamecon-glass
+omarchy bar put piwi.moisson-glass --section right
 ```
+
+Il lit l'état que le mod [EZfarming](https://github.com/PIWI10/EZfarming) écrit chaque seconde : installe le
+mod dans ton Minecraft (Fabric), lance une récolte, la pastille apparaît.
 
 Ouvrir ou fermer la carte sans souris : `omarchy-shell piwi.moisson-glass toggle`.
 
