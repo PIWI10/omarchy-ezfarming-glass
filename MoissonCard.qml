@@ -222,7 +222,7 @@ PopupWindow {
             Behavior on color { ColorAnimation { duration: Style.duration(240) } }
           }
           Text {
-            text: "MOISSON"
+            text: "EZFARMING"
             textFormat: Text.PlainText
             font.family: root.sans
             font.pixelSize: 11
